@@ -1,0 +1,28 @@
+# Archivos de base de datos SQLite (¡IMPORTANTE! No subir la base de datos)
+*.db
+*.sqlite
+*.sqlite3
+
+# 8120650956:AAFSsjCI18IiJUHeiukIPgdGb5QE920H3Q0 (archivos de configuración local)
+config.py
+.env
+secrets.py
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
